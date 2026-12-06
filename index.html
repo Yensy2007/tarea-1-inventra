@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventra | Gestión de inventarios</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, sans-serif;
+            background: #fafaf9;
+            color: #18181b;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: white;
+            border-bottom: 1px solid #e4e4e7;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .etiqueta {
+            font-size: 13px;
+            color: #71717a;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 80px 25px 50px;
+        }
+
+        .categoria {
+            color: #52846a;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: clamp(50px, 10vw, 90px);
+            letter-spacing: -5px;
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        h1 span {
+            color: #52846a;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 500;
+            letter-spacing: -1px;
+        }
+
+        .descripcion {
+            max-width: 550px;
+            color: #71717a;
+            line-height: 1.8;
+        }
+
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 40px 0;
+        }
+
+        .tarjeta {
+            padding: 25px;
+            background: white;
+            border: 1px solid #e4e4e7;
+            border-radius: 12px;
+            transition: 0.2s ease;
+        }
+
+        .tarjeta:hover {
+            border-color: #52846a;
+            transform: translateY(-4px);
+        }
+
+        .numero {
+            color: #52846a;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .tarjeta h4 {
+            font-size: 18px;
+            margin: 15px 0 8px;
+        }
+
+        .tarjeta p {
+            font-size: 14px;
+            color: #71717a;
+            line-height: 1.6;
+        }
+
+        .autor {
+            border-top: 1px solid #e4e4e7;
+            padding-top: 25px;
+        }
+
+        .autor small {
+            color: #71717a;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 8%;
+            border-top: 1px solid #e4e4e7;
+            color: #71717a;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .contenedor {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding-top: 45px;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">inventra.</div>
+        <div class="etiqueta">Proyecto académico</div>
+    </header>
+
+    <main>
+
+        <div class="categoria">
+            SIMPLICIDAD · ORGANIZACIÓN · CONTROL
+        </div>
+
+        <h1>Inventra<span>.</span></h1>
+
+        <h2>Tu inventario, bajo control.</h2>
+
+        <p class="descripcion">
+            Una plataforma diseñada para simplificar
+            la administración de productos, existencias
+            y movimientos en un solo lugar.
+        </p>
+
+        <section class="contenedor">
+
+            <article class="tarjeta">
+                <div class="numero">01</div>
+                <h4>Productos</h4>
+                <p>Organiza y administra tu catálogo.</p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="numero">02</div>
+                <h4>Existencias</h4>
+                <p>Controla la disponibilidad de tus productos.</p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="numero">03</div>
+                <h4>Movimientos</h4>
+                <p>Registra las entradas y salidas de inventario.</p>
+            </article>
+
+        </section>
+
+        <section class="autor">
+            <small>DESARROLLADO POR</small>
+            <h3>Yensy Mayerly Castillo Monserrate</h3>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>&copy; 2026 Inventra.</span>
+        <span>Desarrollo Web</span>
+    </footer>
+
+</body>
+</html>
